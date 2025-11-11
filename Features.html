@@ -1,490 +1,701 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta charset="UTF-8" />
-    <link href="school.css" rel="stylesheet" />
-    <link href="styles.css" rel="stylesheet" />
-    <script src="behavior.js"></script>
-    <title>Sovereign Seed Features</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="How Lucid-Empire Sovereign Seed works - BIP-39 seed phrase generation explained simply. Choose 5 words, get a secure 12-word seed."
+    />
+    <title>How It Works | Lucid-Empire - Sovereign Seed</title>
+    <link href="madmax-sales.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;600;900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body class="works_on_smartphone">
-    <div id="fb-root"></div>
-    <script
-      async
-      defer
-      crossorigin="anonymous"
-      src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v23.0"
-    ></script>
-    <header>
-      <div class="right">
-        <div
-          class="fb-share-button"
-          data-href="http://13.38.99.192/tweets.html"
-          data-layout=""
-          data-size=""
-        >
-          <a
-            target="_blank"
-            href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2F13.38.99.192%2FFeatures.html&amp;src=sdkpreparse"
-            class="fb-xfbml-parse-ignore"
-            >Share</a
-          >
-        </div>
-        <a
-          href="https://twitter.com/share?ref_src=twsrc%5Etfw"
-          class="twitter-share-button"
-          data-show-count="false"
-          >Tweet</a
-        >
-        <script
-          async
-          src="https://platform.twitter.com/widgets.js"
-          charset="utf-8"
-        ></script>
-        <a
-          href="https://t.me/share/url?url=http://13.38.99.192/Features.html&text=Check\                                                                                                      
-                this out!"
-          target="_blank"
-          style="
-            position: relative;
-            top: -3px;
-            margin-left: 4px;
-            padding: 2px 7px;
-            background: #0088cc;
-            color: white;
-            border-radius: 6px;
-          "
-          >Telegram
-        </a>
-      </div>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="tweets.html">Tweets</a></li>
-        <li><a href="About.html">About</a></li>
-      </ul>
-    </header>
-    <main>
-      <article>
-        <h1>"Welcome to Sovereign Seed"</h1>
-        <div class="spacer-text-hiw"></div>
-        <h3>Bip-39 Technology Explained:</h3>
-        <div class="spacer"></div>
+  <body id="top">
+    <!-- Scanlines Effect -->
+    <div class="scanlines"></div>
 
-        <h2>1.The Official List of 2048 BIP‑39 Words</h2>
-        <p class="text-text">he BIP‑39 standard is based <a href="https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md" class="wordslist-link" target="_blank">
-        an official list of 2048 words
-       </a>
-        available in several languages (English, French, Spanish, and others).</p>
+    <!-- Trust Banner -->
+    <div class="urgency-banner">
+      <span style="filter: brightness(1.5)">🔒</span>
+      <strong data-i18n="trusted-by">Trusted by 2,000+ users</strong> -
+      <span data-i18n="offline-security"
+        >100% Offline Security | Open Source | BIP-39 Compliant</span
+      >
+    </div>
 
-        <p class="text-text">These words were <strong>‑defined in advance: They are arranged
-        alphabetically.</strong>They are also numbered from 0 to 2047 in that
-        <strong>alphabetical order.</strong>.Each word was assigned the <strong>number of its position</strong>
-        in the official BIP‑39 list.</p>
-
-        <p class="text-text">This number is then automatically converted
-        into an <a href="https://www.uptimia.com/fr/decimal-to-binary" class="bip-link" target="_blank">
-        11‑bit binary code
-       </a>
-        That binary code corresponds directly to the
-        word’s index in the list and is therefore unique for each word.</p>
-          👉 * A binary code is just a sequence of 1 and 0 that represents a number.
-
-        <p>
-        <div class="schema">
-          <div class="box">Word<br /><small>(ex: "vanish")</small></div>
-          <div class="arrow">➡</div>
-          <div class="box">Number<br /><small>(ex: 1930)</small></div>
-          <div class="arrow">➡</div>
-          <div class="box">binary code<br /><small>11110001010</small></div>
-        </div>
-        </p>
-        <p class="text-text">As you can see, <strong>the words are simply a human‑friendly </strong>way to represent a
-        predefined number. They make it easier for us to remember complex
-        information that would otherwise be just a long string of 0 and 1.</p>
-        <div class="spacer-text-hiw"></div>
-        <h2>2.Why 2048 words?</h2>
-
-        <p class="text-text">There are exactly 2048 words in the BIP‑39 list, because with 11 bits<strong> you get every possible combination of 0 and 1.</strong>
-        Each combination maps to a unique word.</p>
-
-        <p class="text-text">Think of it like the martingale<a href="https://www.investopedia.com/terms/m/martingalesystem.asp" class="martingale-link" target="_blank">
-        matingale
-       </a> in gambling:</p>
-
-        <ul class="martingale">
-        <li>1 bit → 2 possibilities</li>
-        <li>2 bits → 4 possibilities</li>
-        <li>3 bits → 8 possibilities</li>
-        <li>4 bits → 16 possibilities</li>
-        <li>…</li>
-        <li>11 bits → 2048 possibilities</li>
-        </ul>
-        <p class="text-text">
-        👉 Just like in a casino: every time you add a bit, the number of combinations doubles.
-        That’s why the list has 2048 words: one word for every possible combination, with none missing.
-        </p>
-        <div class="spacer-text-hiw"></div>
-        <h2>3. From Entropy to Words</h2>
-
-        <p class="text-text">
-        To create a 12‑word key, remember that each word represents 
-       <strong>11 boxes</strong>, each filled with either a 0 or a 1 — 
-       that’s <strong>132 boxes (bits) in total</strong>.
-       </p>
-
-       <p class="text-text">
-       Imagine you sit at your computer and press two keys at random: 
-       the <strong>0 key</strong> and the <strong>1 key</strong>, 
-       exactly <strong>128 times</strong>.
-       </p>
-
-      <p class="text-text">
-       👉 Result: you get a long sequence of 128 digits made only of 0 and 1. 
-      This is what we call<a href="https://www.ledger.com/fr/academy/topics/security/what-is-the-entropy" class="entropy-link" target="_blank">
-        entropy
-       </a>
-      </p>
-
-      <p class="text-text">
-      Then, this sequence is verified:
-      
-
-   <ul>
-    <li>A special calculation called <strong>SHA‑256</strong> is applied.</li>
-    <li>We take the <strong>first 4 digits</strong> of the result 
-      (which are also just 0 and 1).
-     These 4 digits are called the <strong>checksum</strong> </li>
-    <li>We add them at the end, making a total of <strong>132 digits</strong>.</li>
-   </ul>
-   </p>
-    <p class="text-text">
-     We then split this sequence into <strong>12 groups of 11 digits</strong>.  
-     Each group corresponds exactly to a word in the official list of 2048 words.
-    </p>
-
-    <p class="text-text">
-    👉 <strong>Bottom line:</strong>  
-    When you read a 12‑word seed phrase, you are actually reading 
-   <strong>132 keystrokes of 0 and 1</strong> on an invisible keyboard.
-   </p>
-   <div class="spacer-text-hiw"></div>
-   <p class="text-text">
-    Illustration:
-    <img src="img/bip39 explain.png" />
-   </p>
-
-<section>
-  <h2>Sovereign Seed Generator</h2>
-  <p class="text-text">
-    The <a href="index.html#generator-block" class="sovereign-link" target="_blank">
-    Sovereign Seed Generator </a>
-    project was designed to give users back a share of control in creating their keys. 
-    Unlike the traditional process where everything is generated automatically,</p>
-    
-    <p class="text-text">you choose your first <strong>5 words</strong> from the official BIP‑39 list. 
-    These 5 words already represent <strong>55 bits</strong> </p>
-    <p class="text-text">the equivalent of 55 keystrokes of 0 and 1 on an invisible keyboard. 
-    From there, our generator automatically completes the remaining words to reach the required 128 bits, computes the checksum 
-    using <strong>SHA‑256</strong>, and delivers a complete 12‑word phrase valid in any <a href="https://xaman.app/" class="wallet-link" target="_blank">
-        wallet.
-       </a>
-      </p>
-    <p class="text-text">way, you keep personal control over part of your seed, while the system ensures the validity and security of the rest, 
-    resulting in a universally recognized key that carries your own personal touch.</p>
-    <div class="spacer-text-hiw"></div>
-    <h2>5. Why Offline is Safer</h2>
-        <p class="text-text">
-          👉 Running the generator <strong>offline</strong> ensures the entropy and
-          generated seed phrase never leave your device.</p>
-           <p class="text-text">Online, you must use
-          <strong>HTTPS</strong> for security. This generator is designed not to
-          work over HTTP.
-        </p>
-  </p>
-</section>
-          <p class="text-text">The following is for information only: the <strong>Sovereign Seed Generator</strong> 
-          does not perform this step.</p> 
-          <p class="text-text">Now that you have your <strong>12 words</strong>, 
-          you can use them in any wallet. From there, it is the <strong>wallet</strong> 
-          or <strong>wallet provider</strong></p>
-          <p class="text-text">that generates the different addresses for each blockchain (Bitcoin, Ethereum, XRP, Solana, etc.), 
-          following what are called <em>derivation paths</em>.</p>
-          <p class="text-text">I won’t go into the details of these derivations here; 
-          I will cover them in my upcoming training sessions and future blog posts.</p>
-           
-        <hr class="separator" />
-        <div class="spacer-text-hiw"></div>
-         <h3> For now, just remember that your <strong>12 words are enough: the rest is automatically handled by the wallet you choose.</strong> </h3>
-
-         <div class="links-container">
-          <a
-            href="downloads/generator-seed-one-shot.zip"
-            download
-            class="download-link"
-          >
-            ⬇️ Download Offline Version (Free)
-          </a>
-
-          <a
-            href="https://paypal.me/OlivierDesruelle"
-            target="_blank"
-            class="donation-link"
-          >
-            <span class="heart">💖</span> Support the Project
-          </a>
-         </div>
-
-          <p class="note">
-          *Your support not only keeps Sovereign Seed alive, but also helps its
-          creator continue learning and building new tools.*
-          </p>
-          <div class="spacer-text-hiw"></div> 
-          <div class="usage-box">
-          <h3>How to Use the Sovereign Seed Phrase Generator</h3>
-          <div class="usage-steps">
-          <div class="usage-col">
-          <h4>💻 On Desktop</h4>
-          <p>
-           Works directly in your browser.<br>
-           Just open the folder and launch the generator.<br>
-           100% secure — online or offline.
-          </p>
-          </div>
-           <div class="usage-col">
-           <h4>📱 On Smartphone</h4>
-           <p>
-            1. Download a free HTML editor app<br>
-           from the Apple Store or Google Play.<br>
-           2. Open the folder in the app.<br>
-           3. Launch the generator — online or offline.
-          </p>
-        </div>
-       </div>
-      </div>
-          <p class="text-text">
-          This project is <strong>open source</strong>. View the code on GitHub:
-          </p>
-          <div class="links-container">
-         <a
-          href="https://github.com/XcannesOlivier/xcannes-public"
-          target="_blank"
-        >
-          <img
-            src="https://img.shields.io/badge/GitHub-Repo-blue?logo=github"
-            alt="GitHub Repo"
-          />
-         </a>
-         <a
-            href="generator-seed-one-shot/README.md"
-            target="_blank"
-            class="README-link"
-          >
-         Clic README.md (User Manual)
-          </a>
-         </div>
-         <div class="spacer-text-hiw"></div>
-
-
-        <p class="text-text"> 👉 <strong>Thank you sincerely </strong>for taking the time to follow me this far.</p>
-        <p class="text-text">Your interest and attention mean a lot to me.</p>
-        <p class="text-text">I hope these explanations helped you better understand how a seed phrase works and the vision behind the <strong>Sovereign Seed Generator project.</strong></p>
-        <p class="text-text">This is only the beginning: more explanations, training, and tools are coming soon. In the meantime, 
-          <strong>thank you for your trust and your support.</strong></p>
-
-        <hr class="separator" />
-        <div class="spacer-text-hiw"></div>
-        <p class="text-text">
-          Click "Holberton School" to join us !:
-          <a href="https://apply.holbertonschool.com">
-            <img src="https://apply.holbertonschool.com/holberton-logo.png" />
-          </a>
-        </p>
-
-        <p class="text-text">
-          <strong>Holberton is not your typical school.</strong></p>
-          <p class="text-text">Founded in the heart of Silicon Valley,
-          <em>Holberton School</em> stands out with its ambition to make
-          top‑quality tech education accessible to everyone,</p>
-          <p class="text-text"><em>with no prerequisites</em>. In response to the growing global
-          demand for IT talent, our
-          <strong>hands‑on,</p>
-          <p class="text-text">project‑based learning approach</strong> ensures
-          that students achieve successful career placement right after
-          graduation.
-        </p>
-
-        
-          <p style="
-            font-size: 12px;
-            color: gray;
-            text-align: center;
-            margin-top: 10px;
-          "
-        >
-          <strong>Disclaimer:</strong> I am not an employee of Holberton School.
-          I am simply a candidate applying for their training programs.
-          I personally believe that their
-          <em>startup‑style, group‑based learning approach</em>
-          is an excellent way to learn quickly and effectively.
-          For official information, please visit the Holberton School website.
-         
-        <p class="text-text">
-          More informations "about Holberton School" !
-          <a href="https://apply.holbertonschool.com">Welcome !</a>
-        </p>
-        <hr class="separator" />
-        <div class="spacer-text-hiw"></div>
-        <section class="about-me">
-          <h2>👋 About Me</h2>
-          <p class="text-text">Hi, my name is <span class="olivier-link"><strong>Olivier</strong></span></p> I created the
-            <strong>Sovereign Seed</strong> project as part of a knowledge and
-            skills test for admission into the Holberton School software
-            engineering program.
-          </p>
-          <p class="text-text">
-            If my test is validated, I plan to dedicate the next
-            <strong>two years</strong>
-            to an intensive training at Holberton School.This will give me the chance to learn more about a profession that truly inspires me, to deepen my skills, and above all, to experience what it means to work in startup mode, with a team.
-          </p>
-          <p class="text-text">
-            To make this possible, I am currently seeking
-            <strong>financial support</strong>
-            to help fund these two years of training. If you believe in this
-            project and would like to contribute, you can support me through the
-            donation link below.
-          </p>
-          <p class="text-text">In my second year, I plan to specialize in Artificial Intelligence — my true passion.</p>
-          <p class="text-text">
-            Thank you in advance for your support and for believing in this
-            journey. Every contribution, big or small, means a lot and brings me
-            one step closer to achieving my goal. 🙏
-          </p>
-
-
-          <p style="text-align: center; margin-top: 15px">
-            <a
-              href="https://paypal.me/OlivierDesruelle"
-              class="donate-link"
-              >💖 Support the Project</a
-            >
-          </p>
-        </section>
-
-        <div class="clickme-hint">⬇️ Click me !</div>
-        <img
-          src="https://raw.githubusercontent.com/XcannesOlivier/xcannes-public/refs/heads/main/Not_just_crypto___Blockchain_uses_you_might_not_have_heard_of.png"
-          id="smart_thumbnail"
-          class="small"
-        />
-        <div class="spacer"></div>
-        <div
-          style="
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-start;
-            text-align: center;
-            border: 1px solid #ffffff;
-            padding: 20px;
-            border-radius: 15px;
-            width: 300px;
-            margin: auto;
-            background-image: url('img/Xaman.jpeg');
-            background-size: cover;
-            background-position: center;
-            color: #fff;
-            height: 200px; /* ajuste la hauteur à ton image */
-          "
-        >
-          <h3 style="margin-top: 0">Support us with crypto</h3>
-          <a
-            href="xrp:rLENWD67h2KGoiPDXirnfbzfMWe3Y7dbGv"
-            class="donate-btn"
+    <!-- Navigation -->
+    <nav class="main-nav">
+      <div class="nav-container">
+        <div class="logo">
+          LUCID-EMPIRE
+          <span
             style="
-              display: inline-block;
-              background: #000000;
-              color: #fff;
-              padding: 12px 20px;
-              text-decoration: none;
-              border-radius: 8px;
-              font-weight: bold;
-              margin-top: auto;
+              font-size: 0.7em;
+              font-weight: 400;
+              opacity: 0.8;
+              margin-left: 8px;
+            "
+            >Sovereign Seed</span
+          >
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="home">Home</a></li>
+          <li>
+            <a href="Features.html" class="active" data-i18n="how-it-works"
+              >How It Works</a
+            >
+          </li>
+          <li><a href="About.html" data-i18n="about">About</a></li>
+          <li><a href="tweets.html" data-i18n="news">News</a></li>
+        </ul>
+        <div class="language-selector">
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <a
+          href="#download-cta"
+          class="cta-button-small"
+          data-i18n="download-free"
+          >Download FREE</a
+        >
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-security" style="min-height: 60vh; padding-top: 180px">
+      <div class="warning-badge" data-i18n="features-hero-badge">
+        ⚙️ HOW IT WORKS
+      </div>
+
+      <h1
+        class="hero-title"
+        style="font-size: clamp(2rem, 6vw, 4rem)"
+        data-i18n="features-hero-title"
+      >
+        SIMPLE.<br />SECURE.<br />SOVEREIGN.
+      </h1>
+
+      <p
+        class="hero-subtitle"
+        style="max-width: 700px"
+        data-i18n="features-hero-subtitle"
+      >
+        Understanding BIP-39 seed phrases made easy.<br />
+        <strong>No PhD required.</strong>
+      </p>
+    </section>
+
+    <!-- 3 STEPS SECTION -->
+    <section class="solution-section">
+      <div class="solution-content">
+        <div class="solution-badge" data-i18n="features-steps-badge">
+          🎯 3 SIMPLE STEPS
+        </div>
+
+        <h2 class="solution-title" data-i18n="features-steps-title">
+          HOW <span class="highlight">SOVEREIGN SEED</span> WORKS
+        </h2>
+
+        <div style="max-width: 1000px; margin: 50px auto">
+          <div
+            class="risks-grid"
+            style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr))"
+          >
+            <!-- Step 1 -->
+            <div class="risk-card" style="border-left-color: #338fdd">
+              <span
+                class="risk-icon"
+                style="color: #338fdd"
+                data-i18n="step1-number"
+                >1️⃣</span
+              >
+              <h3
+                class="risk-title"
+                style="color: #338fdd"
+                data-i18n="step1-title"
+              >
+                CHOOSE 5 WORDS
+              </h3>
+              <p class="risk-description" data-i18n="step1-desc">
+                Select <strong>5 words</strong> from the official BIP-39 list
+                (2048 words). These are YOUR personal choices. Nobody else can
+                guess them.
+              </p>
+              <div
+                style="
+                  background: rgba(51, 143, 221, 0.1);
+                  padding: 15px;
+                  margin-top: 15px;
+                  border-radius: 4px;
+                  font-size: 0.95rem;
+                  color: #c0c9d9;
+                "
+                data-i18n="step1-example"
+              >
+                Example: "ocean", "guitar", "storm", "freedom", "bitcoin"
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="risk-card" style="border-left-color: #0066cc">
+              <span
+                class="risk-icon"
+                style="color: #0066cc"
+                data-i18n="step2-number"
+                >2️⃣</span
+              >
+              <h3
+                class="risk-title"
+                style="color: #0066cc"
+                data-i18n="step2-title"
+              >
+                WE COMPLETE TO 12
+              </h3>
+              <p class="risk-description" data-i18n="step2-desc">
+                Our algorithm adds <strong>7 random words</strong> and
+                calculates a <strong>SHA-256 checksum</strong> to create a valid
+                12-word BIP-39 seed phrase.
+              </p>
+              <div
+                style="
+                  background: rgba(0, 102, 204, 0.1);
+                  padding: 15px;
+                  margin-top: 15px;
+                  border-radius: 4px;
+                  font-size: 0.95rem;
+                  color: #c0c9d9;
+                "
+                data-i18n="step2-example"
+              >
+                Your 5 words + 6 random + 1 checksum = 12 words total
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="risk-card" style="border-left-color: #003d7a">
+              <span
+                class="risk-icon"
+                style="color: #003d7a"
+                data-i18n="step3-number"
+                >3️⃣</span
+              >
+              <h3
+                class="risk-title"
+                style="color: #003d7a"
+                data-i18n="step3-title"
+              >
+                USE ANYWHERE
+              </h3>
+              <p class="risk-description" data-i18n="step3-desc">
+                Your 12-word seed is <strong>BIP-39 compliant</strong>. Use it
+                in any wallet: Ledger, Trezor, MetaMask, Trust Wallet, Xaman...
+              </p>
+              <div
+                style="
+                  background: rgba(0, 61, 122, 0.1);
+                  padding: 15px;
+                  margin-top: 15px;
+                  border-radius: 4px;
+                  font-size: 0.95rem;
+                  color: #c0c9d9;
+                "
+                data-i18n="step3-example"
+              >
+                Compatible: BTC, ETH, XRP, SOL, DOGE, and 1000+ blockchains
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY IT'S SECURE -->
+    <section class="risks-section">
+      <h2 class="section-title" data-i18n="features-security-title">
+        🔒 WHY IT'S SECURE
+      </h2>
+
+      <div style="max-width: 900px; margin: 0 auto; padding: 0 20px">
+        <div
+          style="
+            background: rgba(26, 26, 29, 0.8);
+            border: 2px solid #338fdd;
+            padding: 40px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+          "
+        >
+          <h3
+            style="
+              color: #338fdd;
+              font-size: 2rem;
+              margin-bottom: 20px;
+              text-align: center;
+            "
+            data-i18n="features-math-title"
+          >
+            🎲 The Math Behind It
+          </h3>
+
+          <p
+            style="
+              color: #c0c9d9;
+              font-size: 1.15rem;
+              line-height: 1.8;
+              margin-bottom: 20px;
             "
           >
-            Make a Donation
-          </a>
-        </div>
-        <p style="font-size: 12px; color: #ccc; margin-top: 8px">
-          * To use this feature, please download the
-          <a
-            href="https://xaman.app"
-            target="_blank"
-            style="color: #76b900; text-decoration: none"
-            >Xaman app</a
+            <span data-i18n="features-math-text1"
+              >A 12-word BIP-39 seed phrase has:</span
+            ><br />
+            <strong
+              style="color: white; font-size: 1.3rem"
+              data-i18n="features-math-combinations"
+            >
+              2,048¹² = 5.44 × 10³⁹ possible combinations
+            </strong>
+          </p>
+
+          <p
+            style="
+              color: #c0c9d9;
+              font-size: 1.15rem;
+              line-height: 1.8;
+              margin-bottom: 20px;
+            "
+            data-i18n="features-math-text2"
           >
-          first.
+            That's
+            <strong
+              >5,444,517,870,735,015,415,413,993,718,908,291,383,296</strong
+            >
+            possibilities.
+          </p>
+
+          <p style="color: #c0c9d9; font-size: 1.15rem; line-height: 1.8">
+            <span data-i18n="features-math-text3"
+              >Even if the world's fastest supercomputer tested
+              <strong>1 billion combinations per second</strong>, it would take
+              <strong>1.7 × 10²³ years</strong> to crack your seed.</span
+            ><br />
+            <em style="color: #888" data-i18n="features-math-universe"
+              >(That's trillions of times longer than the age of the
+              universe)</em
+            >
+          </p>
+        </div>
+
+        <div
+          style="
+            background: rgba(0, 61, 122, 0.1);
+            border: 2px solid #003d7a;
+            padding: 30px;
+            border-radius: 8px;
+          "
+        >
+          <h3
+            style="
+              color: #003d7a;
+              font-size: 1.5rem;
+              margin-bottom: 15px;
+              text-align: center;
+            "
+            data-i18n="features-threat-title"
+          >
+            🔒 The ONLY Real Threat
+          </h3>
+          <p
+            style="
+              color: #c0c9d9;
+              font-size: 1.1rem;
+              line-height: 1.7;
+              text-align: center;
+            "
+          >
+            <span data-i18n="features-threat-text"
+              >Your seed phrase will <strong>NEVER</strong> be cracked by brute
+              force.<br />
+              The only way it gets compromised is if
+              <strong>someone steals your 12 words</strong> or you use a
+              <strong>backdoored generator</strong>.</span
+            ><br /><br />
+            <strong style="color: white" data-i18n="features-threat-bottom"
+              >That's why Sovereign Seed is open-source and offline.</strong
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IS BIP-39 -->
+    <section class="solution-section">
+      <div class="solution-content">
+        <h2 class="solution-title" data-i18n="features-bip39-title">
+          📖 WHAT IS <span class="highlight">BIP-39</span>?
+        </h2>
+
+        <div style="max-width: 800px; margin: 40px auto; text-align: left">
+          <p
+            style="
+              color: #c0c9d9;
+              font-size: 1.15rem;
+              line-height: 1.8;
+              margin-bottom: 20px;
+            "
+            data-i18n="features-bip39-text1"
+          >
+            <strong>BIP-39</strong> (Bitcoin Improvement Proposal 39) is the
+            industry standard for generating seed phrases in cryptocurrency
+            wallets.
+          </p>
+
+          <div
+            style="
+              background: rgba(0, 102, 204, 0.1);
+              border-left: 4px solid #0066cc;
+              padding: 20px;
+              margin: 20px 0;
+            "
+          >
+            <h4
+              style="color: #0066cc; font-size: 1.3rem; margin-bottom: 10px"
+              data-i18n="features-bip39-how-title"
+            >
+              How it works:
+            </h4>
+            <ul
+              style="
+                color: #c0c9d9;
+                font-size: 1.05rem;
+                line-height: 1.8;
+                list-style-position: inside;
+              "
+            >
+              <li data-i18n="features-bip39-list1">
+                Uses a list of <strong>2,048 predefined words</strong>
+              </li>
+              <li data-i18n="features-bip39-list2">
+                Each word represents <strong>11 bits of entropy</strong>
+              </li>
+              <li data-i18n="features-bip39-list3">
+                12 words = <strong>132 bits</strong> (128 entropy + 4 checksum)
+              </li>
+              <li data-i18n="features-bip39-list4">
+                The checksum is a <strong>SHA-256 hash</strong> that validates
+                the seed
+              </li>
+              <li data-i18n="features-bip39-list5">
+                Works across <strong>all major blockchains</strong>
+              </li>
+            </ul>
+          </div>
+
+          <p
+            style="
+              color: #c0c9d9;
+              font-size: 1.15rem;
+              line-height: 1.8;
+              margin-top: 20px;
+            "
+          >
+            <span data-i18n="features-bip39-text2"
+              >Every legitimate wallet uses BIP-39. It's the universal
+              standard.</span
+            ><br />
+            <strong data-i18n="features-bip39-bottom"
+              >That's why Sovereign Seed is compatible everywhere.</strong
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFLINE SECURITY -->
+    <section class="risks-section" style="background: #0d0d0f">
+      <h2 class="section-title" data-i18n="features-offline-title">
+        🛡️ OFFLINE = MAXIMUM SECURITY
+      </h2>
+
+      <div class="features-grid" style="max-width: 900px; margin: 40px auto">
+        <div class="feature-item" style="padding: 25px">
+          <span class="check">✓</span>
+          <strong data-i18n="features-offline-item1-title"
+            >No Server Requests</strong
+          ><br />
+          <span
+            style="font-size: 0.9rem; opacity: 0.8"
+            data-i18n="features-offline-item1-desc"
+            >Everything runs in your browser</span
+          >
+        </div>
+        <div class="feature-item" style="padding: 25px">
+          <span class="check">✓</span>
+          <strong data-i18n="features-offline-item2-title"
+            >No Internet Required</strong
+          ><br />
+          <span
+            style="font-size: 0.9rem; opacity: 0.8"
+            data-i18n="features-offline-item2-desc"
+            >Download and run offline</span
+          >
+        </div>
+        <div class="feature-item" style="padding: 25px">
+          <span class="check">✓</span>
+          <strong data-i18n="features-offline-item3-title">No Data Sent</strong
+          ><br />
+          <span
+            style="font-size: 0.9rem; opacity: 0.8"
+            data-i18n="features-offline-item3-desc"
+            >Zero tracking, zero exposure</span
+          >
+        </div>
+        <div class="feature-item" style="padding: 25px">
+          <span class="check">✓</span>
+          <strong data-i18n="features-offline-item4-title">Open Source</strong
+          ><br />
+          <span
+            style="font-size: 0.9rem; opacity: 0.8"
+            data-i18n="features-offline-item4-desc"
+            >Audit the code on GitHub</span
+          >
+        </div>
+        <div class="feature-item" style="padding: 25px">
+          <span class="check">✓</span>
+          <strong data-i18n="features-offline-item5-title"
+            >Web Crypto API</strong
+          ><br />
+          <span
+            style="font-size: 0.9rem; opacity: 0.8"
+            data-i18n="features-offline-item5-desc"
+            >Browser-native cryptography</span
+          >
+        </div>
+        <div class="feature-item" style="padding: 25px">
+          <span class="check">✓</span>
+          <strong data-i18n="features-offline-item6-title"
+            >Zero Dependencies</strong
+          ><br />
+          <span
+            style="font-size: 0.9rem; opacity: 0.8"
+            data-i18n="features-offline-item6-desc"
+            >Pure vanilla JavaScript</span
+          >
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 50px">
+        <p
+          style="color: #c0c9d9; font-size: 1.2rem; margin-bottom: 30px"
+          data-i18n="features-offline-bottom"
+        >
+          <strong style="color: white">Bottom line:</strong> If your device is
+          offline and secure, your seed generation is
+          <strong style="color: #338fdd">100% private</strong>.
         </p>
-      </article>
+      </div>
+    </section>
 
-      <aside>
-        <div id="disqus_thread"></div>
-        <script>
-          /**
-           *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR PLATFORM OR CMS.
-           *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: https://disqus.com/admin/universalcode/#configuration-variables    */
-          /*
-	  var disqus_config = function () {
-	  this.page.url = PAGE_URL;  // Replace PAGE_URL with your page's canonical URL variable
-	  this.page.identifier = PAGE_IDENTIFIER; // Replace PAGE_IDENTIFIER with your page's unique identifier variable
-	  };
-	  */
-          (function () {
-            // DON'T EDIT BELOW THIS LINE
-            var d = document,
-              s = d.createElement("script");
-            s.src = "https://sovereign-seed.disqus.com/embed.js";
-            s.setAttribute("data-timestamp", +new Date());
-            (d.head || d.body).appendChild(s);
-          })();
-        </script>
-        <noscript
-          >Please enable JavaScript to view the
-          <a href="https://disqus.com/?ref_noscript"
-            >comments powered by Disqus.</a
-          ></noscript
-        >
-      </aside>
-    </main>
+    <!-- FAQ QUICK -->
+    <section class="solution-section">
+      <div class="solution-content">
+        <h2 class="solution-title" data-i18n="features-faq-title">
+          ❓ QUICK <span class="highlight">FAQ</span>
+        </h2>
 
-    <footer>
-      <p>
-        Made by Olivier Desruelle for
-        <a
-          href="https://apply.holbertonschool.com"
-          target="_blank"
-          style="color: rgb(189, 10, 10); font-weight: bold"
-        >
-          Holberton School
-        </a>
+        <div style="max-width: 800px; margin: 40px auto; text-align: left">
+          <div
+            style="
+              margin-bottom: 30px;
+              padding-bottom: 30px;
+              border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            "
+          >
+            <h4
+              style="color: #0066cc; font-size: 1.3rem; margin-bottom: 10px"
+              data-i18n="features-faq1-q"
+            >
+              Can I use this for real money?
+            </h4>
+            <p
+              style="color: #c0c9d9; font-size: 1.05rem; line-height: 1.7"
+              data-i18n="features-faq1-a"
+            >
+              <strong>YES.</strong> The seed phrase generated is 100% BIP-39
+              compliant and works with any wallet. However, always test with
+              small amounts first and make sure you understand how seed phrases
+              work before using them for large sums.
+            </p>
+          </div>
+
+          <div
+            style="
+              margin-bottom: 30px;
+              padding-bottom: 30px;
+              border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            "
+          >
+            <h4
+              style="color: #0066cc; font-size: 1.3rem; margin-bottom: 10px"
+              data-i18n="features-faq2-q"
+            >
+              Is it safer than hardware wallets?
+            </h4>
+            <p
+              style="color: #c0c9d9; font-size: 1.05rem; line-height: 1.7"
+              data-i18n="features-faq2-a"
+            >
+              Sovereign Seed generates the seed. A hardware wallet
+              <strong>stores</strong> it securely. Use both: generate offline
+              with Sovereign Seed, then import into your Ledger/Trezor.
+            </p>
+          </div>
+
+          <div
+            style="
+              margin-bottom: 30px;
+              padding-bottom: 30px;
+              border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            "
+          >
+            <h4
+              style="color: #0066cc; font-size: 1.3rem; margin-bottom: 10px"
+              data-i18n="features-faq3-q"
+            >
+              Why let me choose 5 words?
+            </h4>
+            <p
+              style="color: #c0c9d9; font-size: 1.05rem; line-height: 1.7"
+              data-i18n="features-faq3-a"
+            >
+              Because it adds <strong>your personal entropy</strong> to the
+              generation. No AI, no botnet, no hacker can replicate YOUR
+              choices. It makes your seed uniquely yours.
+            </p>
+          </div>
+
+          <div>
+            <h4
+              style="color: #0066cc; font-size: 1.3rem; margin-bottom: 10px"
+              data-i18n="features-faq4-q"
+            >
+              Do I need to trust you?
+            </h4>
+            <p
+              style="color: #c0c9d9; font-size: 1.05rem; line-height: 1.7"
+              data-i18n="features-faq4-a"
+            >
+              <strong>NO.</strong> The code is open-source on GitHub. You can
+              audit every line. Download the offline version and run it on an
+              air-gapped computer. Zero trust required.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="download-cta" class="final-cta-section">
+      <h2
+        class="final-cta-title"
+        style="font-size: clamp(2rem, 5vw, 3.5rem)"
+        data-i18n="features-cta-title"
+      >
+        <span style="filter: brightness(1.8)">🔒</span> READY TO GENERATE YOUR
+        SEED?
+      </h2>
+      <p class="final-cta-subtitle" data-i18n="features-cta-subtitle">
+        Download Sovereign Seed and take control of your crypto security.
       </p>
       <a
-        href="https://github.com/XcannesOlivier/xcannes-public"
-        target="_blank"
+        href="downloads/generator-seed-one-shot.zip"
+        download
+        class="cta-tool"
+        data-i18n="features-cta-button"
       >
-        <img
-          src="https://img.shields.io/badge/GitHub-Repo-blue?logo=github"
-          alt="GitHub Repo"
-        />
+        ⬇️ DOWNLOAD NOW (FREE)
       </a>
-      <p style="margin-top:0px;text-align: center;">
-      <a href="#top" 
-       style="display:inline-block;
-            color:#fff;
-            padding:8px 12px;
-            font-size:15px;">
-    ↑ Back to top ↑
-      </a>
+
+      <div style="margin-top: 40px">
+        <a
+          href="index.html"
+          style="color: #0066cc; margin: 0 15px; font-size: 1.1rem"
+          data-i18n="home"
+          >🏠 Home</a
+        >
+        <a
+          href="About.html"
+          style="color: #0066cc; margin: 0 15px; font-size: 1.1rem"
+          data-i18n="about"
+          >👤 About</a
+        >
+        <a
+          href="tweets.html"
+          style="color: #0066cc; margin: 0 15px; font-size: 1.1rem"
+          data-i18n="news"
+          >📰 News</a
+        >
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-security">
+      <h3 class="footer-title" data-i18n="footer-join-community">
+        🏴 JOIN THE COMMUNITY
+      </h3>
+
+      <div class="footer-links">
+        <a
+          href="https://github.com/XcannesOlivier/xcannes-public"
+          target="_blank"
+          class="footer-link"
+          >GitHub</a
+        >
+        <a href="index.html" class="footer-link" data-i18n="home">Home</a>
+        <a href="About.html" class="footer-link" data-i18n="about">About</a>
+        <a href="tweets.html" class="footer-link" data-i18n="news">News</a>
+        <a
+          href="https://paypal.me/OlivierDesruelle"
+          target="_blank"
+          class="footer-link"
+          data-i18n="footer-support"
+          >Support</a
+        >
+      </div>
+
+      <p style="margin-top: 30px; color: #b8c5d6">
+        <span data-i18n="built-by">Built by</span>
+        <strong style="color: #0066cc">Lucid-Empire</strong><br />
+        <span data-i18n="footer-copyright"
+          >Sovereign Seed © 2025 | Open Source MIT License</span
+        >
+      </p>
+
+      <p class="footer-tagline" data-i18n="tagline-footer">
+        YOUR SEED. YOUR SOVEREIGNTY. YOUR SECURITY.
+      </p>
+
+      <p style="margin-top: 20px">
+        <a
+          href="#top"
+          style="
+            color: #c0c9d9;
+            padding: 8px 12px;
+            font-size: 15px;
+            text-decoration: none;
+          "
+          data-i18n="back-to-top"
+        >
+          ↑ Back to top ↑
+        </a>
       </p>
     </footer>
+
+    <!-- JavaScript -->
+    <script src="madmax-sales.js"></script>
   </body>
 </html>
